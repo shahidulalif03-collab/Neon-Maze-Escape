@@ -6,7 +6,7 @@ Object Oriented Programing  demo project
 ![Main Menu](main.png)
 
 ### Gameplay
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](gameplay.png)
 
 ### Game Over
-![Game Over](screenshots/game-over.png)
+![Game Over](end.png)
