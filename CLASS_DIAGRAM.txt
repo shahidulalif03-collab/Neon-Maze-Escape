@@ -1,0 +1,16 @@
+CLASS RELATIONSHIPS
+
+Main
+  | creates
+  v
+MazeGame extends JFrame
+  | contains
+  v
+GamePanel extends JPanel
+  | uses             | uses
+  v                  v
+Maze                Player
+
+GamePanel overrides JPanel.paintComponent(Graphics).
+Maze stores key positions using ArrayList<Point>.
+Player keeps x and y private (encapsulation).
