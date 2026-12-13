@@ -1,13 +1,12 @@
 # Neon-Maze-Escape
 Object Oriented Programing  demo project
-<p align="center">
-  <img src="./images/Screenshot 2026-12-13 211255.png" alt="Project Screenshot 1" width="500">
-</p>
+## Game Screenshots
 
-<p align="center">
-  <img src="./images/Screenshot 2026-12-13 211504.png" alt="Project Screenshot 2" width="500">
-</p>
+### Main Menu
+![Main Menu](screenshots/C:\Users\User\Pictures\Screenshots\Screenshot 2026-12-13 211255.png)
 
-<p align="center">
-  <img src="./images/Screenshot 2026-12-13 211519.png" alt="Project Screenshot 3" width="500">
-</p>
+### Gameplay
+![Gameplay](screenshots/gameplay.png)
+
+### Game Over
+![Game Over](screenshots/game-over.png)
